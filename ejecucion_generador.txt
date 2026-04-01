@@ -1,0 +1,25 @@
+==================================================
+INICIO PROCESO GENERACIÓN CREDENCIALES + OFICIOS
+==================================================
+[INFO] Directorio de ejecución: D:\worksapceVSCODE\generador-credenciales
+[INFO] Base de datos SQLite: D:\worksapceVSCODE\generador-credenciales\asignacion.sqlite
+[INFO] Log TXT: D:\worksapceVSCODE\generador-credenciales\ejecucion_generador.txt
+[INFO] Cuerpo fijo: A1.2003 - PRUEBAS
+[INFO] Especialidad fija: ESPECIALIDAD DE PRUEBAS
+[OK] Esquema SQLite preparado
+ERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...
+--------------------------------------------------
+RESUMEN IMPORTACIÓN
+--------------------------------------------------
+Presentados encontrado:     SÍ
+Adjudicados encontrado:     SÍ
+Presentados insertados:     13
+Adjudicados insertados:     13
+Incidencias registradas:    0
+--------------------------------------------------
+[OK] PDFs de credenciales generados: 13
+[OK] PDFs de oficio generados: 4
+[OK] Commit final realizado
+==================================================
+FIN PROCESO
+==================================================
